@@ -465,7 +465,7 @@ wheels = [
 [[package]]
 name = "keri"
 version = "2.1.0.dev1"
-source = { git = "https://github.com/kentbull/keripy.git?rev=b602a59665e0e8cea86d54dbfce22adc044b26a4#b602a59665e0e8cea86d54dbfce22adc044b26a4" }
+source = { git = "https://github.com/kentbull/keripy.git?rev=ea079c6f99df44a6762be0095206724147f43d28#ea079c6f99df44a6762be0095206724147f43d28" }
 dependencies = [
     { name = "apispec" },
     { name = "blake3" },
@@ -518,11 +518,11 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "falcon", specifier = ">=4.0.2" },
-    { name = "keri", git = "https://github.com/kentbull/keripy.git?rev=b602a59665e0e8cea86d54dbfce22adc044b26a4" },
-    { name = "kf-observer", marker = "extra == 'dev'", git = "https://github.com/kentbull/kf-observer.git?rev=11ad2fd0b86e221edd808af0f010ce0bc8fab538" },
-    { name = "kf-observer", marker = "extra == 'test'", git = "https://github.com/kentbull/kf-observer.git?rev=11ad2fd0b86e221edd808af0f010ce0bc8fab538" },
-    { name = "kf-registrar", marker = "extra == 'dev'", git = "https://github.com/kentbull/kf-registrar.git?rev=a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66" },
-    { name = "kf-registrar", marker = "extra == 'test'", git = "https://github.com/kentbull/kf-registrar.git?rev=a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66" },
+    { name = "keri", git = "https://github.com/kentbull/keripy.git?rev=ea079c6f99df44a6762be0095206724147f43d28" },
+    { name = "kf-observer", marker = "extra == 'dev'", git = "https://github.com/kentbull/kf-observer.git?rev=fbcb322015dd69362aa1345a0eaa09bd7f91a41a" },
+    { name = "kf-observer", marker = "extra == 'test'", git = "https://github.com/kentbull/kf-observer.git?rev=fbcb322015dd69362aa1345a0eaa09bd7f91a41a" },
+    { name = "kf-registrar", marker = "extra == 'dev'", git = "https://github.com/kentbull/kf-registrar.git?rev=6a851e5a7aa083fd086dee86dd67f403e805e982" },
+    { name = "kf-registrar", marker = "extra == 'test'", git = "https://github.com/kentbull/kf-registrar.git?rev=6a851e5a7aa083fd086dee86dd67f403e805e982" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.0.2" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=9.0.2" },
     { name = "requests", specifier = ">=2.32.3" },
@@ -533,7 +533,7 @@ provides-extras = ["test", "dev"]
 [[package]]
 name = "kf-observer"
 version = "0.0.1"
-source = { git = "https://github.com/kentbull/kf-observer.git?rev=11ad2fd0b86e221edd808af0f010ce0bc8fab538#11ad2fd0b86e221edd808af0f010ce0bc8fab538" }
+source = { git = "https://github.com/kentbull/kf-observer.git?rev=fbcb322015dd69362aa1345a0eaa09bd7f91a41a#fbcb322015dd69362aa1345a0eaa09bd7f91a41a" }
 dependencies = [
     { name = "falcon" },
     { name = "hio" },
@@ -544,7 +544,7 @@ dependencies = [
 [[package]]
 name = "kf-registrar"
 version = "0.0.1"
-source = { git = "https://github.com/kentbull/kf-registrar.git?rev=a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66#a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66" }
+source = { git = "https://github.com/kentbull/kf-registrar.git?rev=6a851e5a7aa083fd086dee86dd67f403e805e982#6a851e5a7aa083fd086dee86dd67f403e805e982" }
 dependencies = [
     { name = "falcon" },
     { name = "hio" },

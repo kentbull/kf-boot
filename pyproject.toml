@@ -10,21 +10,21 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "falcon>=4.0.2",
-    "keri @ git+https://github.com/kentbull/keripy.git@b602a59665e0e8cea86d54dbfce22adc044b26a4",
+    "keri @ git+https://github.com/kentbull/keripy.git@ea079c6f99df44a6762be0095206724147f43d28",
     "requests>=2.32.3",
 ]
 
 [project.optional-dependencies]
 test = [
     "pytest>=9.0.2",
-    "kf-registrar @ git+https://github.com/kentbull/kf-registrar.git@a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66",
-    "kf-observer @ git+https://github.com/kentbull/kf-observer.git@11ad2fd0b86e221edd808af0f010ce0bc8fab538",
+    "kf-registrar @ git+https://github.com/kentbull/kf-registrar.git@6a851e5a7aa083fd086dee86dd67f403e805e982",
+    "kf-observer @ git+https://github.com/kentbull/kf-observer.git@fbcb322015dd69362aa1345a0eaa09bd7f91a41a",
 ]
 dev = [
     "pytest>=9.0.2",
     "ruff==0.16.2",
-    "kf-registrar @ git+https://github.com/kentbull/kf-registrar.git@a9fee0fa03c54b4bda4e63c0f54e32880b9f5a66",
-    "kf-observer @ git+https://github.com/kentbull/kf-observer.git@11ad2fd0b86e221edd808af0f010ce0bc8fab538",
+    "kf-registrar @ git+https://github.com/kentbull/kf-registrar.git@6a851e5a7aa083fd086dee86dd67f403e805e982",
+    "kf-observer @ git+https://github.com/kentbull/kf-observer.git@fbcb322015dd69362aa1345a0eaa09bd7f91a41a",
 ]
 
 [project.scripts]
