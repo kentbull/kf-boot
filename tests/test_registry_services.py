@@ -47,7 +47,7 @@ def registry_lab(tmp_path):
         ca_pem = ssl.DER_cert_to_PEM_cert(ssl.create_default_context().get_ca_certs(binary_form=True)[0])
         backends, servers = {}, []
         for kind, service in services.items():
-            servant = tcp.Server(ha=("127.0.0.1", 0))
+            servant = tcp.Server(ha=("127.0.0.1", 0), tymeout=30.0)
             stack.callback(servant.close)
             assert servant.reopen()
             servant.eha = servant.ha  # Advertise the port selected by the OS, not the input port zero.
